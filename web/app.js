@@ -150,4 +150,3 @@ form.addEventListener("submit", async event => {
   status.textContent = lines.length + (lines.length === 1 ? " reference processed. " : " references processed. ") +
     "An absent notice does not establish that a paper is unretracted.";
 });
-
