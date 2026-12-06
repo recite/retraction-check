@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'self'">
+  <title>Retraction Check</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+<main>
+  <nav><a href="guide/">User guide</a> · <a href="https://github.com/recite/retraction-check">GitHub</a></nav>
+  <h1>Retraction Check</h1>
+  <p>Check a reference list for retractions, corrections, expressions of concern, and reinstatements recorded by Retraction Watch. Your references stay in this browser.</p>
+  <form id="checker">
+    <label for="refs">References or DOIs</label>
+    <p id="hint">Paste one reference per line. Include the DOI when you have it. You can also paste a complete article title.</p>
+    <textarea id="refs" rows="7" aria-describedby="hint" placeholder="10.1038/nature12968"></textarea>
+    <div class="controls"><button type="submit">Check references</button><button type="button" id="example">Try an example</button></div>
+  </form>
+  <p id="status" role="status" aria-live="polite"></p>
+  <div id="results"></div>
+  <footer>Data from <a href="https://gitlab.com/crossref/retraction-watch-data">Retraction Watch via Crossref</a>. <span id="source"></span></footer>
+</main>
+</body></html>

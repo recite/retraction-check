@@ -1,0 +1,20 @@
+[project]
+name = "retraction-check"
+version = "0.1.0"
+description = "Build the browser-based Retraction Check bibliography checker"
+requires-python = ">=3.12"
+license = "MIT"
+readme = "README.md"
+keywords = ["retractions", "bibliography", "research integrity"]
+classifiers = ["Programming Language :: Python :: 3", "Topic :: Scientific/Engineering :: Information Analysis"]
+dependencies = ["markdown>=3.11.4"]
+
+[project.urls]
+Repository = "https://github.com/recite/retraction-check"
+Homepage = "https://recite.github.io/retraction-check/"
+
+[dependency-groups]
+dev = ["black", "flake8", "isort", "playwright"]
+
+[tool.isort]
+profile = "black"
