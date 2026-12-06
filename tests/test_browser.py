@@ -98,6 +98,16 @@ class BrowserChecks(unittest.TestCase):
             self.assertEqual(method, "GET")
             self.assertIsNone(body)
 
+    def test_later_reinstatement_stays_visible(self):
+        self.check("10.1159/000443123")
+        result = self.page.locator("#results")
+        expect(result).to_contain_text("Reinstatement · 2020-09-01", timeout=60000)
+        timeline = result.locator("strong").all_text_contents()
+        self.assertLess(
+            timeline.index("Retraction · 2020-08-01"),
+            timeline.index("Reinstatement · 2020-09-01"),
+        )
+
     def test_failed_download_can_retry_and_empty_input_is_distinct(self):
         self.check("")
         expect(self.status).to_have_text("Enter a reference or DOI.")
