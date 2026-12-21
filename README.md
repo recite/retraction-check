@@ -1,4 +1,4 @@
-# Retraction Check
+# Retraction Check: find retracted papers in your reference list
 
 Before you submit a manuscript, paste your references into [Retraction Check](https://recite.github.io/retraction-check/). It looks for publication notices in the Retraction Watch database and links you to the evidence so you can decide whether to revise a citation. The checker downloads the index to your browser. Your reference list stays on your device.
 
