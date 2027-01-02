@@ -39,7 +39,7 @@ Crossref also supplies BibTeX, RIS, and other citation styles. [Crossref’s for
 
 ## Run or Deploy
 
-Install Python 3.12 or newer, uv, curl, and make. From the checkout, run:
+Install Python 3.14 or newer, uv, curl, and make. From the checkout, run:
 
 ```sh
 make preview
